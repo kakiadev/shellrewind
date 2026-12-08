@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shellrewind"
+version = "0.1.0"
+description = "Your year in the terminal, Wrapped-style. Reads your bash, zsh or fish history, fully offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Kibru" }]
+keywords = ["shell", "bash", "zsh", "fish", "history", "terminal", "wrapped", "cli"]
+classifiers = [
+  "Environment :: Console",
+  "Operating System :: POSIX",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Shells",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/kakiadev/shellrewind"
+Issues = "https://github.com/kakiadev/shellrewind/issues"
+
+[project.scripts]
+shellrewind = "shellrewind:cli"
+
+[tool.setuptools]
+py-modules = ["shellrewind"]
