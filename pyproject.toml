@@ -7,7 +7,7 @@ name = "shellrewind"
 version = "0.1.0"
 description = "Your year in the terminal, Wrapped-style. Reads your bash, zsh or fish history, fully offline."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = "MIT"
 authors = [{ name = "Kibru" }]
 keywords = ["shell", "bash", "zsh", "fish", "history", "terminal", "wrapped", "cli"]

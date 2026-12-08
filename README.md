@@ -27,7 +27,7 @@ uvx --from git+https://github.com/kakiadev/shellrewind shellrewind
 pipx install git+https://github.com/kakiadev/shellrewind
 ```
 
-Use ← → or space to move between slides, and q to quit. It needs Python 3.9+ on macOS or Linux.
+Use ← → or space to move between slides, and q to quit. It needs Python 3.10+ on macOS or Linux.
 
 ## Share it
 
