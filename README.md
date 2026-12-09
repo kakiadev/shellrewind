@@ -4,6 +4,8 @@
 
 **Spotify Wrapped, but for your terminal.**
 
+[![PyPI](https://img.shields.io/pypi/v/shellrewind)](https://pypi.org/project/shellrewind/)
+
 Your year in commands: top commands, genres, git habits, peak hours, typos, and your terminal personality.<br>
 Bash, zsh and fish. One file, no dependencies, and fully offline: nothing leaves your machine.
 
@@ -14,17 +16,17 @@ Bash, zsh and fish. One file, no dependencies, and fully offline: nothing leaves
 ## Try it
 
 ```bash
+uvx shellrewind
+```
+
+No uv? Any of these work too:
+
+```bash
+pipx run shellrewind
+```
+
+```bash
 curl -fsSL https://raw.githubusercontent.com/kakiadev/shellrewind/main/shellrewind.py | python3 -
-```
-
-Or install it:
-
-```bash
-uvx --from git+https://github.com/kakiadev/shellrewind shellrewind
-```
-
-```bash
-pipx install git+https://github.com/kakiadev/shellrewind
 ```
 
 Use ← → or space to move between slides, and q to quit. It needs Python 3.10+ on macOS or Linux.
