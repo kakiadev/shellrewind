@@ -87,6 +87,10 @@ Bash writes history when a shell exits, so run `history -a` first if you want to
 
 ## Contributing
 
+**We only accept LLM-generated changes.** We do not accept human-written code, including tests.
+See the [contribution guide](CONTRIBUTING.md) for the required authorship declaration and PR
+checklist.
+
 New personalities, typos and genres are the easiest way in. They're plain dictionaries near the top of [`shellrewind.py`](shellrewind.py).
 
 ```bash
@@ -94,3 +98,4 @@ python3 -m unittest discover -s tests
 ```
 
 MIT licensed.
+
